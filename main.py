@@ -77,7 +77,7 @@ async def hello(interaction: discord.Interaction):
     await interaction.response.send_message("Hello there!")
 
 
-# @bot.tree.command(name="hello", description="Say hello to the bot")
+# @bot.tree.command(name="recap", description="Recap the last 100 messages")
 # async def recap(ctx):
 #     recent = messages[-100:]
 
@@ -99,6 +99,8 @@ async def hello(interaction: discord.Interaction):
 #     summary = response.choices[0].message.content
 
 #     await ctx.send(summary)
+
+# openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
 
 
 bot.run(DISCORD_TOKEN)
